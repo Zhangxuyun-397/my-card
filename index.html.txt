@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html>
 <head>
-        <meta charset="UTF-8">
-        <title>我的个人名片</title>
-        <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>我的名片</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-        <div class="card">
-              <h1>Hello,我是张三</h1>
-              <p>前端开发学习者</p>
-        </div>
+    <div class="card">
+        <h1>你好，我的 GitHub</h1>
+        <p>这是我成功部署的网页！</p>
+    </div>
 </body>
 </html>

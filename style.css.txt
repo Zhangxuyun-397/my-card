@@ -1,14 +1,2 @@
-body {
-       background-color: #f0f2f5;
-       font-family: sans-serif;
-       display: flex
-       justify-content: center;
-       margin-top: 100px
-}
-.card {
-     background: white;
-     padding: 40px;
-     border-radius: 10px
-     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-     text-align: center;
-}
+body { background-color: #f0f2f5; text-align: center; margin-top: 100px; font-family: sans-serif; }
+.card { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); display: inline-block; }
